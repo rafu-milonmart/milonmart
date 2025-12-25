@@ -1,0 +1,340 @@
+{
+    "matches": [
+        {
+            "match_no": 1,
+            "team1": "Sylhet Titans",
+            "team2": "Rajshahi Warriors",
+            "venue": "Sylhet International Stadium",
+            "time": "15:00",
+            "date": "2025-12-26"
+        },
+        {
+            "match_no": 2,
+            "team1": "Noakhali Express",
+            "team2": "Chattogram Royals",
+            "venue": "Sylhet International Stadium",
+            "time": "19:45",
+            "date": "2025-12-26"
+        },
+        {
+            "match_no": 3,
+            "team1": "Dhaka Capitals",
+            "team2": "Rajshahi Warriors",
+            "venue": "Sylhet International Stadium",
+            "time": "13:00",
+            "date": "2025-12-27"
+        },
+        {
+            "match_no": 4,
+            "team1": "Sylhet Titans",
+            "team2": "Noakhali Express",
+            "venue": "Sylhet International Stadium",
+            "time": "18:00",
+            "date": "2025-12-27"
+        },
+        {
+            "match_no": 5,
+            "team1": "Rangpur Riders",
+            "team2": "Chattogram Royals",
+            "venue": "Sylhet International Stadium",
+            "time": "13:00",
+            "date": "2025-12-29"
+        },
+        {
+            "match_no": 6,
+            "team1": "Rajshahi Warriors",
+            "team2": "Noakhali Express",
+            "venue": "Sylhet International Stadium",
+            "time": "18:00",
+            "date": "2025-12-29"
+        },
+        {
+            "match_no": 7,
+            "team1": "Sylhet Titans",
+            "team2": "Chattogram Royals",
+            "venue": "Sylhet International Stadium",
+            "time": "13:00",
+            "date": "2025-12-30"
+        },
+        {
+            "match_no": 8,
+            "team1": "Dhaka Capitals",
+            "team2": "Rangpur Riders",
+            "venue": "Sylhet International Stadium",
+            "time": "18:00",
+            "date": "2025-12-30"
+        },
+        {
+            "match_no": 9,
+            "team1": "Sylhet Titans",
+            "team2": "Dhaka Capitals",
+            "venue": "Sylhet International Stadium",
+            "time": "13:00",
+            "date": "2026-01-01"
+        },
+        {
+            "match_no": 10,
+            "team1": "Rangpur Riders",
+            "team2": "Rajshahi Warriors",
+            "venue": "Sylhet International Stadium",
+            "time": "18:00",
+            "date": "2026-01-01"
+        },
+        {
+            "match_no": 11,
+            "team1": "Dhaka Capitals",
+            "team2": "Chattogram Royals",
+            "venue": "Sylhet International Stadium",
+            "time": "14:00",
+            "date": "2026-01-02"
+        },
+        {
+            "match_no": 12,
+            "team1": "Sylhet Titans",
+            "team2": "Rangpur Riders",
+            "venue": "Sylhet International Stadium",
+            "time": "19:00",
+            "date": "2026-01-02"
+        },
+        {
+            "match_no": 13,
+            "team1": "Rangpur Riders",
+            "team2": "Dhaka Capitals",
+            "venue": "Zohur Ahmed Chowdhury Stadium",
+            "time": "13:00",
+            "date": "2026-01-05"
+        },
+        {
+            "match_no": 14,
+            "team1": "Chattogram Royals",
+            "team2": "Rajshahi Warriors",
+            "venue": "Sylhet International Stadium",
+            "time": "18:00",
+            "date": "2026-01-05"
+        },
+        {
+            "match_no": 15,
+            "team1": "Noakhali Express",
+            "team2": "Sylhet Titans",
+            "venue": "Zohur Ahmed Chowdhury Stadium",
+            "time": "13:00",
+            "date": "2026-01-06"
+        },
+        {
+            "match_no": 14,
+            "team1": "Chattogram Royals",
+            "team2": "Rajshahi Warriors",
+            "venue": "Zohur Ahmed Chowdhury Stadium",
+            "time": "18:00",
+            "date": "2026-01-05"
+        },
+        {
+            "match_no": 16,
+            "team1": "Chattogram Royals",
+            "team2": "Rangpur Riders",
+            "venue": "Chattogram Stadium",
+            "time": "18:00",
+            "date": "2026-01-06"
+        },
+        {
+            "match_no": 17,
+            "team1": "Sylhet Titans",
+            "team2": "Rangpur Riders",
+            "venue": "Chattogram Stadium",
+            "time": "13:00",
+            "date": "2026-01-08"
+        },
+        {
+            "match_no": 18,
+            "team1": "Rajshahi Warriors",
+            "team2": "Dhaka Capitals",
+            "venue": "Chattogram Stadium",
+            "time": "18:00",
+            "date": "2026-01-08"
+        },
+        {
+            "match_no": 19,
+            "team1": "Chattogram Royals",
+            "team2": "Noakhali Express",
+            "venue": "Chattogram Stadium",
+            "time": "14:00",
+            "date": "2026-01-09"
+        },
+        {
+            "match_no": 20,
+            "team1": "Rajshahi Warriors",
+            "team2": "Sylhet Titans",
+            "venue": "Chattogram Stadium",
+            "time": "19:00",
+            "date": "2026-01-09"
+        },
+        {
+            "match_no": 21,
+            "team1": "Rangpur Riders",
+            "team2": "Noakhali Express",
+            "venue": "Chattogram Stadium",
+            "time": "13:00",
+            "date": "2026-01-11"
+        },
+        {
+            "match_no": 22,
+            "team1": "Chattogram Royals",
+            "team2": "Dhaka Capitals",
+            "venue": "Chattogram Stadium",
+            "time": "18:00",
+            "date": "2026-01-11"
+        },
+        {
+            "match_no": 23,
+            "team1": "Rajshahi Warriors",
+            "team2": "Rangpur Riders",
+            "venue": "Chattogram Stadium",
+            "time": "13:00",
+            "date": "2026-01-12"
+        },
+        {
+            "match_no": 24,
+            "team1": "Noakhali Express",
+            "team2": "Dhaka Capitals",
+            "venue": "Chattogram Stadium",
+            "time": "18:00",
+            "date": "2026-01-12"
+        },
+        {
+            "match_no": 25,
+            "team1": "Dhaka Capitals",
+            "team2": "Noakhali Express",
+            "venue": "Dhaka International Stadium",
+            "time": "13:00",
+            "date": "2026-01-15"
+        },
+        {
+            "match_no": 26,
+            "team1": "Chattogram Royals",
+            "team2": "Sylhet Titans",
+            "venue": "Dhaka International Stadium",
+            "time": "18:00",
+            "date": "2025-01-15"
+        },
+        {
+            "match_no": 27,
+            "team1": "Noakhali Express",
+            "team2": "Rajshahi Warriors",
+            "venue": "Dhaka International Stadium",
+            "time": "14:00",
+            "date": "2026-01-16"
+        },
+        {
+            "match_no": 28,
+            "team1": "Dhaka Capitals",
+            "team2": "Sylhet Titans",
+            "venue": "Sylhet International Stadium",
+            "time": "19:00",
+            "date": "2026-01-16"
+        },
+        {
+            "match_no": 29,
+            "team1": "Rajshahi Warriors",
+            "team2": "Chattogram Royals",
+            "venue": "Dhaka International Stadium",
+            "time": "13:00",
+            "date": "2026-01-17"
+        },
+        {
+            "match_no": 30,
+            "team1": "Noakhali Express",
+            "team2": "Rangpur Riders",
+            "venue": "Dhaka International Stadium",
+            "time": "18:00",
+            "date": "2026-01-17"
+        },
+        {
+            "match_no": 31,
+            "team1": "TBC",
+            "team2": "TBC",
+            "venue": "Dhaka International Stadium",
+            "time": "13:00",
+            "date": "2026-01-19"
+        },
+        {
+            "match_no": 32,
+            "team1": "TBC",
+            "team2": "TBC",
+            "venue": "Dhaka International Stadium",
+            "time": "18:00",
+            "date": "2026-01-19"
+        },
+        {
+            "match_no": 33,
+            "team1": "TBC",
+            "team2": "TBC",
+            "venue": "Dhaka International Stadium",
+            "time": "18:00",
+            "date": "2026-01-21"
+        },
+        {
+            "match_no": 34,
+            "team1": "TBC",
+            "team2": "TBC",
+            "venue": "Dhaka International Stadium",
+            "time": "19:00",
+            "date": "2026-01-23"
+        }
+    ],
+    "points_table": [
+        {
+            "team": "Sylhet Strikers",
+            "M": 0,
+            "W": 0,
+            "L": 0,
+            "D": 0,
+            "P": 0,
+            "NRR": "0"
+        },
+        {
+            "team": "Rajshahi Warriors",
+            "M": 0,
+            "W": 0,
+            "L": 0,
+            "D": 0,
+            "P": 0,
+            "NRR": "0"
+        },
+        {
+            "team": "Dhaka Capitals",
+            "M": 1,
+            "W": 1,
+            "L": 0,
+            "D": 0,
+            "P": 2,
+            "NRR": "2"
+        },
+        {
+            "team": "Noakhali Express",
+            "M": 0,
+            "W": 0,
+            "L": 0,
+            "D": 0,
+            "P": 0,
+            "NRR": "0"
+        },
+        {
+            "team": "Chattogram Royals",
+            "M": 0,
+            "W": 0,
+            "L": 0,
+            "D": 0,
+            "P": 0,
+            "NRR": "0"
+        },
+        {
+            "team": "Rangpur Riders",
+            "M": 0,
+            "W": 0,
+            "L": 0,
+            "D": 0,
+            "P": 0,
+            "NRR": "0"
+        }
+    ]
+}
